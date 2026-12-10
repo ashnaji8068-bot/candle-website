@@ -1,0 +1,927 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "Vanilla Dream",
+      "price": 299,
+      "costPrice": 150,
+      "category": "Scented",
+      "image": "/images/products/vanilla-dream.png",
+      "stock": 9,
+      "description": "Wrap your space in the comforting warmth of vanilla. A little sweetness, a gentle glow, and a whole lot of cozy moments."
+    },
+    {
+      "id": "2",
+      "name": "Rose Bliss",
+      "price": 399,
+      "costPrice": 200,
+      "category": "Floral",
+      "image": "/images/products/Blush Rose Candle Still Life.png",
+      "stock": 9,
+      "description": "Inspired by blooming roses, this candle adds a delicate floral touch and timeless elegance to your favorite space."
+    },
+    {
+      "id": "3",
+      "name": "Lavender Glow",
+      "price": 349,
+      "costPrice": 175,
+      "category": "Scented",
+      "image": "/images/products/lavender Glow.png",
+      "stock": 10,
+      "description": "A beautiful lavender-inspired candle that brings a peaceful touch to your surroundings. Perfect for slow and cozy evenings."
+    },
+    {
+      "id": "4",
+      "name": "Bubble Bliss",
+      "price": 249,
+      "costPrice": 125,
+      "category": "Decorative",
+      "image": "/images/products/bubble-bliss.png",
+      "stock": 10,
+      "description": "More than a candle, it's a little piece of art. Its playful bubble design adds a modern and creative touch to your decor."
+    },
+    {
+      "id": "5",
+      "name": "Floral Bloom",
+      "price": 449,
+      "costPrice": 225,
+      "category": "Floral",
+      "image": "/images/products/Floral Candle with Gentle Glow.png",
+      "stock": 9,
+      "description": "Inspired by the beauty of flowers, this elegant candle brings a charming decorative touch to your home and special moments."
+    },
+    {
+      "id": "6",
+      "name": "Birthday Spark",
+      "price": 199,
+      "costPrice": 100,
+      "category": "Gift Sets",
+      "image": "/images/products/Pastel Birthday Cupcake Candle.png",
+      "stock": 10,
+      "description": "Make celebrations extra special with this adorable birthday-inspired candle. A sweet little addition to your memorable moments."
+    },
+    {
+      "id": "7",
+      "name": "Coconut Cloud",
+      "price": 349,
+      "costPrice": 175,
+      "category": "Scented",
+      "image": "/images/products/Coconut Cloud Bubble Candle Glow.png",
+      "stock": 10,
+      "description": "A soft and cozy coconut-inspired candle that adds a dreamy touch to your space.",
+      "showInAll": false
+    },
+    {
+      "id": "8",
+      "name": "Ocean Breeze",
+      "price": 329,
+      "costPrice": 165,
+      "category": "Scented",
+      "image": "/images/products/Ocean Breeze Candle by the Sea.png",
+      "stock": 10,
+      "description": "Inspired by the freshness of the ocean, this candle brings a calm and refreshing feel to your space.",
+      "showInAll": false
+    },
+    {
+      "id": "9",
+      "name": "Warm Amber",
+      "price": 379,
+      "costPrice": 190,
+      "category": "Scented",
+      "image": "/images/products/Warm Amber Candle Still Life.png",
+      "stock": 10,
+      "description": "A warm amber-inspired candle for a cozy and relaxing atmosphere.",
+      "showInAll": false
+    },
+    {
+      "id": "10",
+      "name": "Daisy Glow",
+      "price": 349,
+      "costPrice": 175,
+      "category": "Floral",
+      "image": "/images/products/Daisy Glow Candle Still Life.png",
+      "stock": 10,
+      "description": "A lovely daisy-inspired candle that brings a fresh floral charm to your space.",
+      "showInAll": false
+    },
+    {
+      "id": "11",
+      "name": "Cherry Blossom",
+      "price": 399,
+      "costPrice": 200,
+      "category": "Floral",
+      "image": "/images/products/Dreamy Cherry Blossom Candle Still Life.png",
+      "stock": 10,
+      "description": "Inspired by delicate cherry blossoms, this candle adds a soft and elegant floral touch.",
+      "showInAll": false
+    },
+    {
+      "id": "12",
+      "name": "Teddy Birthday",
+      "price": 429,
+      "costPrice": 215,
+      "category": "Gift Sets",
+      "image": "/images/products/Ivory Teddy Birthday Candle.png",
+      "stock": 10,
+      "description": "A cute teddy birthday candle that makes celebrations extra special.",
+      "showInAll": false
+    },
+    {
+      "id": "13",
+      "name": "Cloud Bubble",
+      "price": 299,
+      "costPrice": 150,
+      "category": "Decorative",
+      "image": "/images/products/Dreamy Cloud Bubble Candle Still Life.png",
+      "stock": 10,
+      "description": "A playful cloud-inspired candle that adds a creative touch to your decor.",
+      "showInAll": false
+    },
+    {
+      "id": "14",
+      "name": "Twisted Elegance",
+      "price": 329,
+      "costPrice": 165,
+      "category": "Decorative",
+      "image": "/images/products/Lavender Spiral Candle Still Life.png",
+      "stock": 10,
+      "description": "A stylish twisted candle that brings a unique decorative charm to your space.",
+      "showInAll": false
+    },
+    {
+      "id": "15",
+      "name": "Mini Bloom",
+      "price": 249,
+      "costPrice": 125,
+      "category": "Decorative",
+      "image": "/images/products/Pastel Good Vibes Flower Candle.png",
+      "stock": 10,
+      "description": "A cute flower-shaped candle that adds a little floral beauty to your decor.",
+      "showInAll": false
+    },
+    {
+      "id": "16",
+      "name": "Sweet Moments",
+      "price": 399,
+      "costPrice": 200,
+      "category": "Gift Sets",
+      "image": "/images/products/Peach Candle Still Life with Good Things.png",
+      "stock": 10,
+      "description": "A sweet little candle gift for making everyday moments special.",
+      "showInAll": false
+    },
+    {
+      "id": "17",
+      "name": "Celebration Box",
+      "price": 499,
+      "costPrice": 250,
+      "category": "Gift Sets",
+      "image": "/images/products/Glow Theory Birthday Candle Gift Box.png",
+      "stock": 10,
+      "description": "A charming candle gift box made for celebrating special moments.",
+      "showInAll": false
+    },
+    {
+      "id": "18",
+      "name": "Cozy Gift Set",
+      "price": 549,
+      "costPrice": 275,
+      "category": "Gift Sets",
+      "image": "/images/products/Lavender Glow Theory Birthday Gift Set.png",
+      "stock": 10,
+      "description": "A cozy candle gift set for sharing warmth and happiness.",
+      "showInAll": false
+    },
+    {
+      "name": "new candle",
+      "price": 299,
+      "costPrice": 168,
+      "category": "luxury",
+      "image": "https://www.fancypantshomes.com/wp-content/uploads/2020/01/luxury-candle-golden.jpg",
+      "description": "luxury gives perfection",
+      "id": "78BANf00Xh8"
+    },
+    {
+      "name": "sandal wood",
+      "price": 400,
+      "costPrice": 349,
+      "category": "woody",
+      "image": "https://bryanandcandy.com/cdn/shop/files/2-Candles-Vintage-Sandalwood-Single.jpg?v=1692696462",
+      "description": "luxury fragrance\n",
+      "id": "YUnm3pvv1bk"
+    },
+    {
+      "name": "frank candle",
+      "price": 489,
+      "costPrice": 356,
+      "category": "fragrance",
+      "image": "https://oemcandle.com/wp-content/uploads/2022/01/petercjl_scented_candle_4e29cb36-9d9c-4557-9dad-da256de68e07.png",
+      "description": "fragmented with 4 months soaked",
+      "id": "hCBW6LYMo1Q",
+      "stock": 6
+    },
+    {
+      "name": "bodycandle",
+      "price": 300,
+      "costPrice": 299,
+      "category": "scented",
+      "image": "https://victoriaslavender.com/cdn/shop/articles/Body-Candle-Lavender-2_c7a25d18-5a31-4fe9-acda-43076173e405.jpg?v=1747870265&width=2800",
+      "description": "asdfgh",
+      "id": "-LN6zfiD_Sk"
+    }
+  ],
+  "users": [
+    {
+      "name": "ashna aji",
+      "email": "ashnaji8068@gmail.com",
+      "password": "ashnaji8068@",
+      "id": "kY9ibp6Stn4",
+      "isBlocked": false,
+      "phone": "9778465979",
+      "address": "PULLICHALIL PEZHAKKAPPILLY MUVATTUPUZHA12",
+      "role": "user"
+    },
+    {
+      "name": "anan",
+      "email": "alfasaji101@gmail.com",
+      "password": " j ",
+      "id": "G7A1R8SjhHY",
+      "isBlocked": false,
+      "role": "user"
+    },
+    {
+      "name": "tester user",
+      "email": "tester@gmail.com",
+      "password": "12345",
+      "id": "dK65v8aaOds",
+      "role": "user"
+    },
+    {
+      "id": "admin001",
+      "name": "GLOW THEORY ADMIN ",
+      "email": "admin@glowtheory.com",
+      "password": "admin123",
+      "role": "admin"
+    },
+    {
+      "name": "shinto",
+      "email": "shinto@gmail.com",
+      "password": "shinto123",
+      "id": "_757Gk-V0H4",
+      "role": "user"
+    },
+    {
+      "name": "Test user",
+      "email": "testuser123@gmail.com",
+      "password": "test123",
+      "role": "user",
+      "isBlocked": false,
+      "id": "3idcl7AORB0"
+    },
+    {
+      "name": "new user",
+      "email": "newuser@gmail.com",
+      "password": "newuser123",
+      "role": "user",
+      "isBlocked": false,
+      "id": "sw5ZQ6gQqfo"
+    }
+  ],
+  "orders": [
+    {
+      "userId": null,
+      "customerName": "alfas aji",
+      "phone": "09961614620",
+      "address": "PULLICHALIL PEZHAKKAPPILLY MUVATTUPUZHA12",
+      "items": [
+        {
+          "id": "2",
+          "name": "Rose Bliss",
+          "price": 399,
+          "category": "Floral",
+          "image": "/images/products/Blush Rose Candle Still Life.png",
+          "description": "Inspired by blooming roses, this candle adds a delicate floral touch and timeless elegance to your favorite space.",
+          "quantity": 1
+        }
+      ],
+      "total": 399,
+      "orderDate": "2026-08-05T08:51:14.260Z",
+      "status": "Processing",
+      "id": "cXyM18tNNkI"
+    },
+    {
+      "userId": null,
+      "customerName": "alfas aji",
+      "phone": "09961614620",
+      "address": "PULLICHALIL PEZHAKKAPPILLY MUVATTUPUZHA12",
+      "items": [
+        {
+          "id": "2",
+          "name": "Rose Bliss",
+          "price": 399,
+          "category": "Floral",
+          "image": "/images/products/Blush Rose Candle Still Life.png",
+          "description": "Inspired by blooming roses, this candle adds a delicate floral touch and timeless elegance to your favorite space.",
+          "quantity": 2
+        }
+      ],
+      "total": 798,
+      "orderDate": "2026-08-18T08:56:46.244Z",
+      "status": "Processing",
+      "id": "6-yqQyyM3pw"
+    },
+    {
+      "userId": null,
+      "customerName": "alfas aji",
+      "phone": "09961614620",
+      "address": "PULLICHALIL PEZHAKKAPPILLY MUVATTUPUZHA12",
+      "items": [
+        {
+          "id": "2",
+          "name": "Rose Bliss",
+          "price": 399,
+          "category": "Floral",
+          "image": "/images/products/Blush Rose Candle Still Life.png",
+          "description": "Inspired by blooming roses, this candle adds a delicate floral touch and timeless elegance to your favorite space.",
+          "quantity": 1
+        }
+      ],
+      "total": 399,
+      "orderDate": "2026-09-07T09:05:06.070Z",
+      "status": "Shipped",
+      "id": "WrtLB0ATE9I"
+    },
+    {
+      "userId": null,
+      "customerName": "alfas aji",
+      "phone": "09961614620",
+      "address": "PULLICHALIL PEZHAKKAPPILLY MUVATTUPUZHA12",
+      "paymentMethod": "Cash on Delivery",
+      "items": [
+        {
+          "id": "2",
+          "name": "Rose Bliss",
+          "price": 399,
+          "category": "Floral",
+          "image": "/images/products/Blush Rose Candle Still Life.png",
+          "description": "Inspired by blooming roses, this candle adds a delicate floral touch and timeless elegance to your favorite space.",
+          "quantity": 2
+        }
+      ],
+      "total": 798,
+      "orderDate": "2026-09-20T09:18:32.319Z",
+      "status": "Shipped",
+      "id": "A0qmDNuBLuY"
+    },
+    {
+      "userId": null,
+      "customerName": "alfas aji",
+      "phone": "09961614620",
+      "address": "PULLICHALIL PEZHAKKAPPILLY MUVATTUPUZHA12",
+      "paymentMethod": "Cash on Delivery",
+      "items": [
+        {
+          "id": "3",
+          "name": "Lavender Glow",
+          "price": 349,
+          "category": "Scented",
+          "image": "/images/products/lavender Glow.png",
+          "description": "A beautiful lavender-inspired candle that brings a peaceful touch to your surroundings. Perfect for slow and cozy evenings.",
+          "quantity": 3
+        },
+        {
+          "id": "2",
+          "name": "Rose Bliss",
+          "price": 399,
+          "category": "Floral",
+          "image": "/images/products/Blush Rose Candle Still Life.png",
+          "description": "Inspired by blooming roses, this candle adds a delicate floral touch and timeless elegance to your favorite space.",
+          "quantity": 1
+        },
+        {
+          "id": "1",
+          "name": "Vanilla Dream",
+          "price": 299,
+          "category": "Scented",
+          "image": "/images/products/vanilla-dream.png",
+          "description": "Wrap your space in the comforting warmth of vanilla. A little sweetness, a gentle glow, and a whole lot of cozy moments.",
+          "quantity": 1
+        }
+      ],
+      "total": 1745,
+      "orderDate": "2026-10-03T09:54:43.439Z",
+      "status": "Cancelled",
+      "id": "sJue1oRBnFI"
+    },
+    {
+      "userId": null,
+      "customerName": "alfas aji",
+      "phone": "09961614620",
+      "address": "PULLICHALIL PEZHAKKAPPILLY MUVATTUPUZHA12",
+      "paymentMethod": "Cash on Delivery",
+      "items": [
+        {
+          "id": "2",
+          "name": "Rose Bliss",
+          "price": 399,
+          "category": "Floral",
+          "image": "/images/products/Blush Rose Candle Still Life.png",
+          "description": "Inspired by blooming roses, this candle adds a delicate floral touch and timeless elegance to your favorite space.",
+          "quantity": 2
+        }
+      ],
+      "total": 798,
+      "orderDate": "2026-10-15T10:15:17.000Z",
+      "status": "Shipped",
+      "id": "uHstnVZJF_Q"
+    },
+    {
+      "userId": null,
+      "customerName": "alfas aji",
+      "phone": "09961614620",
+      "address": "PULLICHALIL PEZHAKKAPPILLY MUVATTUPUZHA12",
+      "paymentMethod": "Cash on Delivery",
+      "items": [
+        {
+          "id": "2",
+          "name": "Rose Bliss",
+          "price": 399,
+          "category": "Floral",
+          "image": "/images/products/Blush Rose Candle Still Life.png",
+          "description": "Inspired by blooming roses, this candle adds a delicate floral touch and timeless elegance to your favorite space.",
+          "quantity": 2
+        }
+      ],
+      "total": 798,
+      "orderDate": "2026-10-25T10:19:53.804Z",
+      "status": "Delivered",
+      "id": "Wjg6qLUM8nE"
+    },
+    {
+      "userId": null,
+      "customerName": "alfas aji",
+      "phone": "09961614620",
+      "address": "PULLICHALIL PEZHAKKAPPILLY MUVATTUPUZHA12",
+      "paymentMethod": "Card Payment",
+      "items": [
+        {
+          "id": "2",
+          "name": "Rose Bliss",
+          "price": 399,
+          "category": "Floral",
+          "image": "/images/products/Blush Rose Candle Still Life.png",
+          "description": "Inspired by blooming roses, this candle adds a delicate floral touch and timeless elegance to your favorite space.",
+          "quantity": 1
+        },
+        {
+          "id": "3",
+          "name": "Lavender Glow",
+          "price": 349,
+          "category": "Scented",
+          "image": "/images/products/lavender Glow.png",
+          "description": "A beautiful lavender-inspired candle that brings a peaceful touch to your surroundings. Perfect for slow and cozy evenings.",
+          "quantity": 1
+        }
+      ],
+      "total": 748,
+      "orderDate": "2026-11-02T14:36:20.324Z",
+      "status": "Delivered",
+      "id": "kvWEt5rCBsM"
+    },
+    {
+      "userId": null,
+      "customerName": "alfas aji",
+      "phone": "09961614620",
+      "address": "PULLICHALIL PEZHAKKAPPILLY MUVATTUPUZHA12",
+      "paymentMethod": "Cash on Delivery",
+      "items": [
+        {
+          "id": "2",
+          "name": "Rose Bliss",
+          "price": 399,
+          "category": "Floral",
+          "image": "/images/products/Blush Rose Candle Still Life.png",
+          "description": "Inspired by blooming roses, this candle adds a delicate floral touch and timeless elegance to your favorite space.",
+          "quantity": 1
+        }
+      ],
+      "total": 399,
+      "orderDate": "2026-11-10T04:21:27.345Z",
+      "status": "Shipped",
+      "id": "3mhR5id0ewI"
+    },
+    {
+      "userId": null,
+      "customerName": "alfas aji",
+      "phone": "09961614620",
+      "address": "PULLICHALIL PEZHAKKAPPILLY MUVATTUPUZHA12",
+      "paymentMethod": "Cash on Delivery",
+      "items": [
+        {
+          "id": "4",
+          "name": "Bubble Bliss",
+          "price": 249,
+          "category": "Decorative",
+          "image": "/images/products/bubble-bliss.png",
+          "description": "More than a candle, it's a little piece of art. Its playful bubble design adds a modern and creative touch to your decor.",
+          "quantity": 1
+        },
+        {
+          "id": "5",
+          "name": "Floral Bloom",
+          "price": 449,
+          "category": "Floral",
+          "image": "/images/products/Floral Candle with Gentle Glow.png",
+          "description": "Inspired by the beauty of flowers, this elegant candle brings a charming decorative touch to your home and special moments.",
+          "quantity": 1
+        },
+        {
+          "id": "18",
+          "name": "Cozy Gift Set",
+          "price": 549,
+          "category": "Gift Sets",
+          "image": "/images/products/Lavender Glow Theory Birthday Gift Set.png",
+          "description": "A cozy candle gift set for sharing warmth and happiness.",
+          "showInAll": false,
+          "quantity": 1
+        },
+        {
+          "id": "16",
+          "name": "Sweet Moments",
+          "price": 399,
+          "category": "Gift Sets",
+          "image": "/images/products/Peach Candle Still Life with Good Things.png",
+          "description": "A sweet little candle gift for making everyday moments special.",
+          "showInAll": false,
+          "quantity": 1
+        }
+      ],
+      "total": 1646,
+      "orderDate": "2026-11-15T15:42:47.677Z",
+      "status": "Pending",
+      "id": "3JkGrPaxLkQ"
+    },
+    {
+      "userId": null,
+      "customerName": "alfas aji",
+      "phone": "09961614620",
+      "address": "PULLICHALIL PEZHAKKAPPILLY MUVATTUPUZHA12",
+      "paymentMethod": "UPI",
+      "items": [
+        {
+          "id": "2",
+          "name": "Rose Bliss",
+          "price": 399,
+          "category": "Floral",
+          "image": "/images/products/Blush Rose Candle Still Life.png",
+          "description": "Inspired by blooming roses, this candle adds a delicate floral touch and timeless elegance to your favorite space.",
+          "quantity": 2
+        },
+        {
+          "id": "1",
+          "name": "Vanilla Dream",
+          "price": 299,
+          "category": "Scented",
+          "image": "/images/products/vanilla-dream.png",
+          "description": "Wrap your space in the comforting warmth of vanilla. A little sweetness, a gentle glow, and a whole lot of cozy moments.",
+          "quantity": 1
+        },
+        {
+          "id": "6",
+          "name": "Birthday Spark",
+          "price": 199,
+          "category": "Gift Sets",
+          "image": "/images/products/Pastel Birthday Cupcake Candle.png",
+          "description": "Make celebrations extra special with this adorable birthday-inspired candle. A sweet little addition to your memorable moments.",
+          "quantity": 1
+        }
+      ],
+      "total": 1296,
+      "orderDate": "2026-11-20T09:45:17.956Z",
+      "status": "Shipped",
+      "id": "ttidh29yQOA"
+    },
+    {
+      "userId": "kY9ibp6Stn4",
+      "customerName": "ashna aji",
+      "phone": "09961614620",
+      "address": "PULLICHALIL PEZHAKKAPPILLY MUVATTUPUZHA12",
+      "paymentMethod": "Cash on Delivery",
+      "items": [
+        {
+          "name": "new candle",
+          "price": 899,
+          "category": "floral",
+          "image": "https://static.vecteezy.com/system/resources/previews/027/031/480/non_2x/creative-burning-candle-on-a-wooden-background-ai-generative-free-photo.jpg",
+          "description": "hbgyuf6",
+          "id": "1doaJ3ZN9Tc",
+          "quantity": 1
+        },
+        {
+          "id": "2",
+          "name": "Rose Bliss",
+          "price": 399,
+          "category": "Floral",
+          "image": "/images/products/Blush Rose Candle Still Life.png",
+          "stock": 10,
+          "description": "Inspired by blooming roses, this candle adds a delicate floral touch and timeless elegance to your favorite space.",
+          "quantity": 1
+        }
+      ],
+      "total": 1298,
+      "orderDate": "2026-11-24T06:22:24.619Z",
+      "status": "Shipped",
+      "id": "ZFq6VktULx8"
+    },
+    {
+      "userId": "admin001",
+      "customerName": "Ashna Aji",
+      "phone": "65564363636",
+      "address": "dgzhtgjtzjnxtg",
+      "paymentMethod": "Cash on Delivery",
+      "orderDate": "2026-12-07T06:51:39.602Z",
+      "items": [
+        {
+          "id": "2",
+          "name": "Rose Bliss",
+          "price": 399,
+          "costPrice": 200,
+          "category": "Floral",
+          "image": "/images/products/Blush Rose Candle Still Life.png",
+          "stock": 10,
+          "description": "Inspired by blooming roses, this candle adds a delicate floral touch and timeless elegance to your favorite space.",
+          "quantity": 1
+        }
+      ],
+      "total": 399,
+      "status": "Pending",
+      "id": "gZSaUeARsn8"
+    },
+    {
+      "userId": "admin001",
+      "customerName": "alfas aji",
+      "phone": "09961614620",
+      "address": "PULLICHALIL PEZHAKKAPPILLY MUVATTUPUZHA12",
+      "paymentMethod": "Cash on Delivery",
+      "orderDate": "2026-12-07T10:19:23.420Z",
+      "items": [
+        {
+          "id": "2",
+          "name": "Rose Bliss",
+          "price": 399,
+          "costPrice": 200,
+          "category": "Floral",
+          "image": "/images/products/Blush Rose Candle Still Life.png",
+          "stock": 10,
+          "description": "Inspired by blooming roses, this candle adds a delicate floral touch and timeless elegance to your favorite space.",
+          "quantity": 1
+        }
+      ],
+      "total": 399,
+      "status": "Pending",
+      "id": "ttG4szi8RF4"
+    },
+    {
+      "userId": "kY9ibp6Stn4",
+      "customerName": "thouseef",
+      "phone": "99009275302536",
+      "address": "helloo no address",
+      "paymentMethod": "Cash on Delivery",
+      "orderDate": "2026-12-07T10:25:16.755Z",
+      "items": [
+        {
+          "id": "2",
+          "name": "Rose Bliss",
+          "price": 399,
+          "costPrice": 200,
+          "category": "Floral",
+          "image": "/images/products/Blush Rose Candle Still Life.png",
+          "stock": 10,
+          "description": "Inspired by blooming roses, this candle adds a delicate floral touch and timeless elegance to your favorite space.",
+          "quantity": 1
+        }
+      ],
+      "total": 399,
+      "status": "Pending",
+      "id": "BXfXptS8pBM"
+    },
+    {
+      "userId": "kY9ibp6Stn4",
+      "customerName": "Ashna Aji",
+      "phone": "9778465979",
+      "address": "Ashna Aji \nPullichalil(H)\nMuvattupuzha",
+      "paymentMethod": "Cash on Delivery",
+      "orderDate": "2026-12-08T06:41:14.435Z",
+      "items": [
+        {
+          "id": "13",
+          "name": "Cloud Bubble",
+          "price": 299,
+          "costPrice": 150,
+          "category": "Decorative",
+          "image": "/images/products/Dreamy Cloud Bubble Candle Still Life.png",
+          "stock": 10,
+          "description": "A playful cloud-inspired candle that adds a creative touch to your decor.",
+          "showInAll": false,
+          "cartId": "2pD8_yhHIrE",
+          "userId": "kY9ibp6Stn4",
+          "quantity": 2
+        },
+        {
+          "id": "14",
+          "name": "Twisted Elegance",
+          "price": 329,
+          "costPrice": 165,
+          "category": "Decorative",
+          "image": "/images/products/Lavender Spiral Candle Still Life.png",
+          "stock": 10,
+          "description": "A stylish twisted candle that brings a unique decorative charm to your space.",
+          "showInAll": false,
+          "cartId": "HzZgKtaVsXk",
+          "userId": "kY9ibp6Stn4",
+          "quantity": 2
+        },
+        {
+          "id": "16",
+          "name": "Sweet Moments",
+          "price": 399,
+          "costPrice": 200,
+          "category": "Gift Sets",
+          "image": "/images/products/Peach Candle Still Life with Good Things.png",
+          "stock": 10,
+          "description": "A sweet little candle gift for making everyday moments special.",
+          "showInAll": false,
+          "cartId": "NYSyKsG-nDc",
+          "userId": "kY9ibp6Stn4",
+          "quantity": 4
+        }
+      ],
+      "total": 2852,
+      "status": "Pending",
+      "id": "avNLYV-UY7c"
+    },
+    {
+      "userId": "kY9ibp6Stn4",
+      "customerName": "Ashna Aji",
+      "phone": "234567890-98765",
+      "address": "asdfghjk",
+      "paymentMethod": "Cash on Delivery",
+      "orderDate": "2026-12-08T07:38:02.663Z",
+      "items": [
+        {
+          "name": "bodycandle",
+          "price": 300,
+          "costPrice": 299,
+          "category": "scented",
+          "image": "https://victoriaslavender.com/cdn/shop/articles/Body-Candle-Lavender-2_c7a25d18-5a31-4fe9-acda-43076173e405.jpg?v=1747870265&width=2800",
+          "description": "asdfgh",
+          "id": "-LN6zfiD_Sk",
+          "quantity": 1
+        }
+      ],
+      "total": 300,
+      "status": "Pending",
+      "id": "9sBPNs38Tgg"
+    },
+    {
+      "userId": "kY9ibp6Stn4",
+      "customerName": "Ashna Aji",
+      "phone": "34567890",
+      "address": "dfsehdkuyguh",
+      "paymentMethod": "Cash on Delivery",
+      "orderDate": "2026-12-08T07:45:37.874Z",
+      "items": [
+        {
+          "id": "2",
+          "name": "Rose Bliss",
+          "price": 399,
+          "costPrice": 200,
+          "category": "Floral",
+          "image": "/images/products/Blush Rose Candle Still Life.png",
+          "stock": 10,
+          "description": "Inspired by blooming roses, this candle adds a delicate floral touch and timeless elegance to your favorite space.",
+          "quantity": 1
+        }
+      ],
+      "total": 399,
+      "status": "Pending",
+      "id": "BWXbpsnRTHs"
+    },
+    {
+      "userId": "kY9ibp6Stn4",
+      "customerName": "Ashna Aji",
+      "phone": "2345678",
+      "address": "gfgfgvhjkl",
+      "paymentMethod": "Cash on Delivery",
+      "orderDate": "2026-12-08T07:49:03.831Z",
+      "items": [
+        {
+          "id": "1",
+          "name": "Vanilla Dream",
+          "price": 299,
+          "costPrice": 150,
+          "category": "Scented",
+          "image": "/images/products/vanilla-dream.png",
+          "stock": 10,
+          "description": "Wrap your space in the comforting warmth of vanilla. A little sweetness, a gentle glow, and a whole lot of cozy moments.",
+          "quantity": 1
+        }
+      ],
+      "total": 299,
+      "status": "Pending",
+      "id": "K3MeGyS1LG8"
+    },
+    {
+      "userId": "kY9ibp6Stn4",
+      "customerName": "Ashna Aji",
+      "phone": "345678000000000000",
+      "address": "ashna aji \npullichalil (H)\nMuvattupuzha",
+      "paymentMethod": "Cash on Delivery",
+      "orderDate": "2026-12-08T09:39:07.082Z",
+      "items": [
+        {
+          "id": "5",
+          "name": "Floral Bloom",
+          "price": 449,
+          "costPrice": 225,
+          "category": "Floral",
+          "image": "/images/products/Floral Candle with Gentle Glow.png",
+          "stock": 10,
+          "description": "Inspired by the beauty of flowers, this elegant candle brings a charming decorative touch to your home and special moments.",
+          "quantity": 1
+        }
+      ],
+      "total": 449,
+      "status": "Pending",
+      "id": "tbMOW56A8Vo"
+    }
+  ],
+  "carts": [
+    {
+      "userId": null,
+      "productId": "2",
+      "quantity": 3,
+      "id": "ZMG09eTLbR0"
+    },
+    {
+      "userId": null,
+      "productId": "1",
+      "quantity": 1,
+      "id": "oLSQuhb_G2g"
+    },
+    {
+      "userId": null,
+      "productId": "3",
+      "quantity": 3,
+      "id": "sa4Y6FygPHM"
+    },
+    {
+      "userId": null,
+      "productId": "2",
+      "quantity": 1,
+      "id": "PAQLzMST3W0"
+    },
+    {
+      "userId": null,
+      "productId": "1",
+      "quantity": 1,
+      "id": "udGzCu573VU"
+    },
+    {
+      "userId": "_757Gk-V0H4",
+      "productId": "3",
+      "quantity": 3,
+      "id": "0IDaNYycc3Y"
+    },
+    {
+      "userId": "admin001",
+      "productId": "2",
+      "quantity": 1,
+      "id": "xYk5_H3xUvM"
+    },
+    {
+      "userId": "kY9ibp6Stn4",
+      "productId": "-LN6zfiD_Sk",
+      "quantity": 1,
+      "id": "PfdPso1_Zyw"
+    }
+  ],
+  "wishlists": [
+    {
+      "userId": null,
+      "productId": "2",
+      "id": "RmqZYOb4Xv4"
+    },
+    {
+      "userId": null,
+      "productId": "3",
+      "id": "b5WlSfJmemQ"
+    },
+    {
+      "userId": null,
+      "productId": "1",
+      "id": "auOSHHEmOUQ"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
